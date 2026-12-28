@@ -10,13 +10,13 @@
 
 ### 机场特点：
 
-**顶级机场：** **便宜里面最稳定，稳定里面最便宜**，适合主用，官网需开代理访问。（2026/12/28 可能是用的人多了曾经的王者已经跌落神坛，不过瘦死的骆驼比马大用还是能用！在找到替代之前暂时推荐libcyber，从这几年的历史来看速度和稳定性都很好AI支持度也好。）
+**顶级机场：** **便宜里面最稳定，稳定里面最便宜**，适合主用，官网需开代理访问。（2026/12/28 可能是用的人多了曾经的王者已经跌落神坛，不过瘦死的骆驼比马大至少它便宜只是可能需要经常切换节点。）
 
 **cherry：** **节点最多**，有流媒体免登陆节点（Netflix）、Cherry Emby等特色。（2026/12/28 群里有人反馈￥15套餐晚高峰限速200kb。）
 
 **libcyber：** **延迟最低**，价格比较贵适合商务用途，支持专线，建议可以买个5G流量的半年套餐做为紧急备用。
 
-**两元店：** **流量最多**，但是非常不稳定，曾经有超过好几个月无法使用的记录，比较适合用来下载。
+**几鸡：** **暂时过渡**，以20套餐举例直连节点延迟很低节点数量也挺多但**全是台湾节点**，性价比差点不过也是长期监控列表里问题比较少的了。
 
 **迷雾通：** **免费套餐**，网速可以浏览图片较少的网页，**该机场没有订阅链接**必须下载官方客户端注册使用。
 
@@ -28,7 +28,7 @@
 | [顶级机场](https://xn--mes358a9urctx.com/#/register?code=CdPfraNB) | ★★★☆☆ | >100M | 高 | 直连 | Hy2 | 中 | 6.5/1T | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/3) |
 | [cherry](https://go.chynet.net/auth/register?code=qqoY) | ★★★☆☆ | >100M | 中 | 中转 | SS | 中 | 15/200G | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/2) |
 | [libcyber](https://d9a2c35d.lcgoto.com/register?aff_code=bd9d23b4-3052-c362-3015-44e8cc962f55) | ★★★★☆ | >100M | 低 | 中转 | SS | 高 | 12.9/30G | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/6) |
-| [两元店](https://xn--5hqx9equq.com/#/register?code=642GSxns) | ★★☆☆☆ | >100M | 高 | 中转 | SS | 低 | 6/1T | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/1) |
+| [几鸡](https://j05.tbcache.us/waf/qFxz9ts9YvaRuJrg2) | ★★★☆☆ | >100M | 低 | 直连 | Hy2 | 高 | 20/300G | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/5) |
 | [迷雾通](https://geph.io/zhs) | ★★★★☆ | 待补充 | 待补充 | 待补充 | 待补充 | 高 | 42/无限 | [**查看**](https://github.com/ChaselDutt/VPN-Deep-Test/issues/7) |
 
 <br> 
